@@ -8,3 +8,8 @@ did not provide a license file, upstream's README statement applies.
 Dot is a separate project. It is not affiliated with, endorsed by or maintained by Cutefish or its authors.
 Names, identifiers and logos were changed from Cutefish to Dot in the commit "rebrand: rename Cutefish to Dot";
 copyright lines and the `cutefish.org` domain references were left as they are (no Dot domain has been chosen).
+
+## Default wallpaper
+
+`sources/default.jpg` (the default Dot wallpaper, 2000 x 1125) was supplied by the Dot project owner and is not an
+Unsplash photo. The other files in `sources/` are still Unsplash photos from upstream and are planned to be replaced.
