@@ -1,6 +1,6 @@
-# CutefishOS Wallpaper
+# Dot Wallpaper
 
-CutefishOS's system wallpapers and account pictures.
+Dot's system wallpapers and account pictures.
 
 ## License
 
